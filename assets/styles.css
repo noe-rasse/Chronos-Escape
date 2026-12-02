@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Blood Crow', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 50% 25%, #3f2727 0%, #3a2525 38%, #2f2727 70%, #2a2929 100%);
+    color: #fff;
+}
