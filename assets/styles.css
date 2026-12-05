@@ -51,7 +51,6 @@
     aspect-ratio: 1 / 1;
     border-radius: 50%;
     object-fit: cover;
-    border: solid 2px red
 }
 
 .review-card h3 {
@@ -68,6 +67,12 @@
     margin-top: 10px;
     margin-bottom: 10px;
     background-color: #CD2828;
+}
+
+.stars {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    color: #CD2828;
 }
 
 
