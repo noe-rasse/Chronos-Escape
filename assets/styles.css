@@ -79,4 +79,31 @@
     text-decoration: none;
 }
 
+@media screen and (min-width: 728px) {
+    .site-footer {
+        padding-top: 60px;
+        padding-right: 30px;
+        padding-bottom: 20px;
+        padding-left: 30px;
+    }
+
+    .footer-main {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 30px;
+        padding-bottom: 50px;
+    }
+
+    .footer-brand {
+        font-size: 3rem;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
 /* Fin footer */
