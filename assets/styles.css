@@ -4,7 +4,10 @@
     background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
     color: #fff;
     font-family: "Playfair Display", Georgia, serif;
-    padding: 40px 20px 20px;
+    padding-top: 40px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
 }
 
 /* Fin footer */
