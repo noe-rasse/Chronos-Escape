@@ -21,6 +21,15 @@
     text-align: center;
 }
 
+.review-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
 /* Fin section avis */
 
 /* Footer */
