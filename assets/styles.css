@@ -10,6 +10,17 @@
     font-family: "Playfair Display", Georgia, serif;
 }
 
+.reviews h2 {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 40px;
+    margin-left: 0;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #FFFCE2;
+    text-align: center;
+}
+
 /* Fin section avis */
 
 /* Footer */
