@@ -1,0 +1,109 @@
+/* Footer */
+
+.site-footer {
+    background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
+    color: #fff;
+    font-family: "Playfair Display", Georgia, serif;
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+}
+
+.footer-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-bottom: 2px solid #808080;
+}
+
+.footer-brand {
+    font-size: 2.2rem;
+    line-height: 0.85;
+    letter-spacing: 2px;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Alexandria", sans-serif;
+    text-align: center;
+}
+
+.footer-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-item img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-item h3 {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 6px;
+    margin-left: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.footer-item p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: #C5C5C5;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 40px;
+    padding-left: 0px;
+    padding-right: 0px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    align-items: center;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
+}
+
+@media screen and (min-width: 728px) {
+    .site-footer {
+        padding-top: 60px;
+        padding-right: 30px;
+        padding-bottom: 20px;
+        padding-left: 30px;
+    }
+
+    .footer-main {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 30px;
+        padding-bottom: 50px;
+    }
+
+    .footer-brand {
+        font-size: 3rem;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+/* Fin footer */
