@@ -39,4 +39,13 @@
     height: 24px;
 }
 
+.footer-item h3 {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 6px;
+    margin-left: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
 /* Fin footer */
