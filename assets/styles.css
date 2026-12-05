@@ -1,4 +1,10 @@
 /* Footer */
 
+.site-footer {
+    background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
+    color: #fff;
+    font-family: "Playfair Display", Georgia, serif;
+    padding: 40px 20px 20px;
+}
 
 /* Fin footer */
