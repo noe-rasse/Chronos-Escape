@@ -5,9 +5,9 @@
     color: #fff;
     font-family: "Playfair Display", Georgia, serif;
     padding-top: 40px;
-    padding-right: 20px;
+    padding-right: 40px;
     padding-bottom: 20px;
-    padding-left: 20px;
+    padding-left: 40px;
 }
 
 .footer-main {
@@ -15,6 +15,8 @@
     flex-direction: column;
     gap: 20px;
     padding-bottom: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
     border-bottom: 2px solid #808080;
 }
 
@@ -48,11 +50,33 @@
     font-weight: 600;
 }
 
-footer-item p {
+.footer-item p {
     margin: 0;
     font-size: 0.8rem;
     line-height: 1.5;
     color: #C5C5C5;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 40px;
+    padding-left: 0px;
+    padding-right: 0px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    align-items: center;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
 }
 
 /* Fin footer */
