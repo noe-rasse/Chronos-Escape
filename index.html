@@ -5,13 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="./assets/styles.css">
 </head>
 
 <body>
-    <header>
+    <header class="site-header">
+        <a class="brand" href="#accueil">CHRONO<br>ESCAPE</a>
+        <nav class="main-nav">
+            <a href="#accueil">Accueil</a>
+            <a href="#histoire">Histoire</a>
+            <a href="#galerie">Images du lieu</a>
+            <a href="#infos">Infos pratiques</a>
+            <a href="#avis">Avis clients</a>
+        </nav>
+        <a class="city-button" href="#infos"><img src="assets/location_on.svg" alt=""> Choisir ma ville</a>
     </header>
+
     <main>
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <p class="eyebrow">ESCAPE GAME HORREUR</p>
+                <h1>La Chambre 107</h1>
+                <p class="hero-description">Amiens, 2005. Deux enfants disparus en un mois, puis l’inspecteur chargé de<br class="desktop-break"> l’affaire. Leur dernière adresse connue : 1 Place Maurice Vast. Vous avez<br class="desktop-break"> une heure pour découvrir ce qui se passe dans cette étrange bâtisse.</p>
+                <div class="hero-actions">
+                    <a class="button button-red" href="tel:0102030405"><img src="assets/call.svg" alt=""> Appeler le 01 02 03 04 05</a>
+                    <a class="button button-outline" href="https://taktic.fr/reservation-en-ligne-sur-paris/#/room/65f227877ae272c940fede4c" target="_blank" rel="noopener">Réserver en ligne</a>
+                </div>
+                <p class="age-note">Interdit aux moins de 12 ans / déconseillé aux moins de 16 ans</p>
+            </div>
+        </section>
+        
         <section class="reviews">
             <h2>Votre avis compte</h2>
             <div class="review-grid">
@@ -83,5 +106,3 @@
         </div>
     </footer>
 </body>
-
-</html>
