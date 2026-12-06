@@ -1,501 +1,85 @@
-
+/* Reset minimal pour éviter les marges par défaut du navigateur */
 * {
-    box-sizing: border-box;
-}
-:root {
-    color-scheme: dark;
-    --cream: #fffce2;
-    --muted: #d9d3a4;
-    --red: #cd2828;
-    --dark: #151515;
-}
-html {
-    scroll-behavior: smooth;
-}
-body {
-    margin: 0;
-    background: #1d1d1d;
-    color: var(--cream);
-    font-family: "Alice", serif;
-}
-a {
-    color: inherit;
-    text-decoration: none;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-/* Header */
-.site-header {
-    width: 100%;
-    min-height: 78px;
-    padding: 14px 40px;
-    position: absolute;
-    z-index: 5;
-    top: 0;
-    left: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 34px;
-    background: rgba(36, 36, 36, .96);
-    font-family: "Alexandria", sans-serif;
-}
-.brand, .footer-brand {
-    font-family: "Alexandria", sans-serif;
-    font-size: 19px;
-    line-height: .8;
-    letter-spacing: -.08em;
-    text-align: center;
-    flex: 0 0 auto;
-}
-.main-nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 42px;
-    flex: 1;
-}
-.main-nav a {
-    font-size: 12px;
-    font-weight: 700;
-    white-space: nowrap;
-}
-.city-button, .button, .small-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    font-family: "Alexandria", sans-serif;
-    font-weight: 700;
-    text-transform: uppercase;
-}
-.city-button {
-    padding: 11px 22px;
-    border-radius: 30px;
-    background: #e63a3a;
-    font-size: 11px;
-    white-space: nowrap;
-}
-.city-button img {
-    width: 16px;
-    height: 16px;
+.galerie-section {
+  width: 100%;
+  min-height: 960px;
+  padding: 80px 20px;
+  background-image: url(./394a9bff7644864e02a58639d73585c906382f18.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+
+  font-family: 'Alice', serif;
+  color: #fffce2;
+  text-align: center;
 }
 
-/* Hero */
-.hero {
-    min-height: 980px;
-    display: grid;
-    place-items: center;
-    text-align: center;
-    padding: 130px 24px 80px;
-    background: linear-gradient(rgba(0, 0, 0, .53), rgba(0, 0, 0, .60)), url("./fbbf7830795616e80f4471d5f69902667135f327.jpg") center / cover no-repeat;
-}
-.hero-content {
-    width: min(100%, 900px);
-    margin-top: 40px;
-}
-.eyebrow {
-    margin: 0 0 24px;
-    color: #cf0000;
-    font: 900 17px "Alexandria", sans-serif;
-    letter-spacing: .12em;
-}
-.hero h1 {
-    margin: 0 0 28px;
-    font: 700 clamp(48px, 5.6vw, 88px)/1 "Baskervville SC", serif;
-    letter-spacing: .045em;
-}
-.hero-description {
-    margin: 0 auto 34px;
-    font-size: 17px;
-    line-height: 1.55;
-    letter-spacing: .025em;
-}
-.hero-actions {
-    display: flex;
-    justify-content: center;
-    gap: 18px;
-}
-.button {
-    min-width: 260px;
-    min-height: 56px;
-    padding: 14px 22px;
-    font-size: 13px;
-}
-.button img {
-    width: 18px;
-    height: 18px;
-}
-.button-red, .small-button {
-    background: var(--red);
-}
-.button-outline {
-    border: 1px solid var(--cream);
-}
-.age-note {
-    margin: 25px 0 0;
-    color: #d9d6bb;
-    font-size: 12px;
+/* --- En-tête de la section --- */
+.galerie-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
 }
 
-/* BANDEAU */
-
-.bandeau {
-    background-image: url("./bandeau-papier-peint-1b 2.svg");
-    background-size: cover;
-    background-position: center;
-    height: 3vh;
+.galerie-surtitre {
+  font-size: 18px;
+  letter-spacing: 0.05em;
 }
 
-/* SECTION HISTOIRE */
-
-.section-histoire {
-    color: white;
-    min-height: 820px;
-    padding: 100px max(calc((100% - 1120px) / 2), 8%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background:
-        linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
-        url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
+.galerie-separateur {
+  width: 177px;
+  height: 2px;
+  background-color: #cd2828;
 }
 
-.section-histoire .container {
-    max-width: 1250px;
-    margin: 0 auto;
+.galerie-titre {
+  font-size: 55px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
 }
 
-.section-histoire .split {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 80px;
+/* --- Zone Carrousel (Flèches + Image) --- */
+.galerie-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
 }
 
-.histoire-text {
-    flex: 1;
-    min-width: 0;
+.galerie-image {
+  width: 833px;
+  height: 469px;
+  object-fit: contain;
 }
 
-.histoire-text h2 {
-    margin: 0 0 25px;
-    font-family: "Baskervville SC", serif;
-    font-size: 2.8rem;
-    line-height: 1.15;
-    font-weight: 700;
+.carousel-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
 }
 
-.histoire-text .red-line {
-    width: 150px;
-    height: 3px;
-    margin-bottom: 30px;
-    background-color: #8b2331;
+.carousel-btn:hover {
+  transform: scale(1.1);
 }
 
-.histoire-text > p {
-    margin: 0 0 20px;
-    font-size: 1rem;
-    line-height: 1.6;
-}
-
-.histoire-text .quote {
-    display: flex;
-    align-items: stretch;
-    gap: 18px;
-    margin-top: 30px;
-}
-
-.quote .red-vertical {
-    width: 3px;
-    flex-shrink: 0;
-    background-color: #8b2331;
-}
-
-.quote p {
-    margin: 0;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    font-style: italic;
-}
-
-.histoire-img {
-    flex: 0 0 48%;
-    margin: 0;
-}
-
-.histoire-img img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.4));
-}
-
-/* Avis clients */
-.reviews {
-    padding: 40px 20px 60px;
-    background: linear-gradient(rgba(83, 0, 0, .72), rgba(42, 0, 0, .82)), url("./7e4baadd8a76862e914124bf3573980ad22425ed.png") center / cover no-repeat;
-    font-family: "Playfair Display", Georgia, serif;
-}
-.reviews h2 {
-    margin: 0 0 35px;
-    color: #fff;
-    font-size: 2rem;
-    font-weight: 400;
-    text-align: center;
-}
-.review-grid {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 30px;
-}
-.review-card {
-    min-width: 0;
-    padding: 20px 18px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    color: #211d18;
-    background: url("./papier-quittance-1972 3.svg") center / 100% 100% no-repeat;
-}
-.avatar {
-    width: 60px;
-    height: 60px;
-    flex: 0 0 60px;
-    aspect-ratio: 1 / 1;
-    border-radius: 50%;
-    object-fit: cover;
-}
-.review-body {
-    min-width: 0;
-    flex: 1;
-}
-.review-card h3 {
-    margin: 0;
-    color: #211d18;
-    font-size: 1.1rem;
-    font-weight: 400;
-}
-.review-card h3::after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 2px;
-    margin: 10px 0;
-    background-color: var(--red);
-}
-.stars {
-    display: block;
-    color: var(--red);
-    font-size: 1.4rem;
-    letter-spacing: 2px;
-    white-space: nowrap;
-}
-.review-card p {
-    margin: 12px 0 0;
-    color: #211d18;
-    font-size: .9rem;
-    line-height: 1.5;
-}
-
-/* Footer */
-.site-footer {
-    padding: 40px 40px 20px;
-    background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
-    color: #fff;
-    font-family: "Playfair Display", Georgia, serif;
-}
-.footer-main {
-    max-width: 1200px;
-    min-height: 170px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 28px;
-}
-.footer-brand {
-    font-size: 28px;
-}
-.footer-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 13px;
-}
-.footer-item img {
-    width: 22px;
-    height: 22px;
-    object-fit: contain;
-}
-.footer-item h3 {
-    margin: 0 0 8px;
-    font-size: 15px;
-    font-weight: 700;
-}
-.footer-item p {
-    margin: 0;
-    line-height: 1.5;
-}
-.footer-bottom {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-top: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    border-top: 1px solid rgba(255, 255, 255, .4);
-    font-size: 11px;
-}
-.footer-bottom div {
-    display: flex;
-    gap: 12px;
-}
-
-/* Responsive */
-@media screen and (max-width: 900px) {
-    .site-header {
-        padding: 14px 20px;
-        gap: 18px;
-    }
-    .main-nav {
-        gap: 15px;
-    }
-    .main-nav a {
-        font-size: 10px;
-    }
-    .review-grid {
-        gap: 15px;
-    }
-    .review-card {
-        padding: 16px 12px;
-        gap: 10px;
-    }
-    .avatar {
-        width: 48px;
-        height: 48px;
-        flex-basis: 48px;
-    }
-    .review-card p {
-        font-size: .8rem;
-    }
-    .footer-main {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 30px;
-    }
-}
-@media screen and (max-width: 620px) {
-    .site-header {
-        min-height: 60px;
-        padding: 10px 16px;
-        gap: 10px;
-    }
-    .brand {
-        font-size: 17px;
-    }
-    .main-nav {
-        display: none;
-    }
-    .city-button {
-        padding: 9px 13px;
-        font-size: 9px;
-    }
-    .hero {
-        min-height: 720px;
-        min-height: 100svh;
-        padding: 100px 20px 55px;
-    }
-    .hero-content {
-        margin-top: 0;
-    }
-    .eyebrow {
-        margin-bottom: 15px;
-        font-size: 11px;
-    }
-    .hero h1 {
-        margin-bottom: 20px;
-        font-size: 44px;
-    }
-    .hero-description {
-        font-size: 13px;
-        line-height: 1.5;
-    }
-    .desktop-break {
-        display: none;
-    }
-    .hero-actions {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
-    .button {
-        width: min(100%, 280px);
-        min-height: 44px;
-        font-size: 10px;
-    }
-    .age-note {
-        font-size: 9px;
-    }
-    .reviews {
-        padding: 35px 20px 45px;
-    }
-    .reviews h2 {
-        margin-bottom: 25px;
-        font-size: 1.7rem;
-    }
-    .review-grid {
-        grid-template-columns: 1fr;
-        max-width: 420px;
-        gap: 14px;
-    }
-    .review-card {
-        min-height: 145px;
-        padding: 18px 20px;
-        gap: 14px;
-    }
-    .avatar {
-        width: 58px;
-        height: 58px;
-        flex-basis: 58px;
-    }
-    .review-card h3 {
-        font-size: 1rem;
-    }
-    .stars {
-        font-size: 1.15rem;
-    }
-    .review-card p {
-        margin-top: 8px;
-        font-size: .78rem;
-    }
-    .site-footer {
-        padding: 30px 24px 18px;
-    }
-    .footer-main {
-        min-height: 0;
-        padding-bottom: 25px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-    }
-    .footer-brand {
-        align-self: center;
-        margin-bottom: 8px;
-    }
-    .footer-item {
-        font-size: 11px;
-    }
-    .footer-item h3 {
-        font-size: 13px;
-    }
-    .footer-bottom {
-        align-items: flex-start;
-        flex-direction: column;
-        font-size: 9px;
-    }
+.carousel-btn img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
 }
