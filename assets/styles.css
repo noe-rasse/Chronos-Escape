@@ -759,6 +759,142 @@ a {
 
 }
 
+.salles-section {
+  width: 100%;
+  min-height: 962px;
+  padding: 94px 24px;
+  background-color: #161616;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Alice', serif;
+  color: #fffce2;
+}
+
+.salles-container {
+  width: 100%;
+  max-width: 1240px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 78px;
+}
+
+/* --- En-tête de section --- */
+.salles-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.salles-surtitre {
+  font-size: 18px;
+  letter-spacing: 0.05em;
+}
+
+.salles-separateur {
+  width: 177px;
+  height: 2px;
+  background-color: #cd2828;
+  display: block;
+}
+
+.salles-titre {
+  font-size: 48px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+/* --- Grille des 3 cartes --- */
+.salles-grid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 80px;
+}
+
+/* --- Carte d'une salle --- */
+.salle-card {
+  width: 360px;
+  min-height: 580px;
+  padding: 8px 22px 28px;
+  background-color: #0d0d0d; /* Remplaçable par background-image: url(".../papier.jpg") */
+  box-shadow: 0px 0px 19.6px 11px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.salle-image {
+  width: 346px;
+  height: 210px;
+  max-width: 100%;
+  object-fit: cover;
+  box-shadow: 4px 4px 10.2px rgba(0, 0, 0, 0.25);
+}
+
+.salle-body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  flex: 1;
+}
+
+.salle-nom {
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.15;
+}
+
+.salle-description {
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  line-height: 1.35;
+}
+
+/* --- Bouton "Plus d'informations" --- */
+.salle-btn {
+  width: 242px;
+  height: 50px;
+  padding: 0 15px;
+  border-radius: 30px;
+  background-color: #e63a3a;
+  color: #fff;
+  text-decoration: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  font-family: 'Alexandria', sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.salle-btn:hover {
+  background-color: #cf2d2d;
+  transform: translateY(-2px);
+}
+
+.salle-btn-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
 /* Section avis */
 
 .reviews {
