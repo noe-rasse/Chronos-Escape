@@ -1,0 +1,85 @@
+
+/* SECTION HISTOIRE */
+
+.section-histoire {
+    color: white;
+    min-height: 820px;
+    padding: 100px max(calc((100% - 1120px) / 2), 8%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
+        url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
+}
+
+.section-histoire .container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.section-histoire .split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.histoire-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.histoire-text h2 {
+    margin: 0 0 25px;
+    font-family: "Baskervville SC", serif;
+    font-size: 2.8rem;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.histoire-text .red-line {
+    width: 150px;
+    height: 3px;
+    margin-bottom: 30px;
+    background-color: #8b2331;
+}
+
+.histoire-text > p {
+    margin: 0 0 20px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.histoire-text .quote {
+    display: flex;
+    align-items: stretch;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.quote .red-vertical {
+    width: 3px;
+    flex-shrink: 0;
+    background-color: #8b2331;
+}
+
+.quote p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.histoire-img {
+    flex: 0 0 48%;
+    margin: 0;
+}
+
+.histoire-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.4));
+}
