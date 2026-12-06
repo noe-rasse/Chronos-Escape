@@ -9,7 +9,9 @@
   width: 100%;
   min-height: 960px;
   padding: 80px 20px;
-  background-image: url(./394a9bff7644864e02a58639d73585c906382f18.jpg);
+  background:
+        linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
+        url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
