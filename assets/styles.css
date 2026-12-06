@@ -172,38 +172,40 @@ a {
 /* SECTION HISTOIRE */
 
 .galerie-section {
-  width: 100%;
-  min-height: 960px;
-  padding: 80px 20px;
-  background:
+    width: 100%;
+    min-height: 960px;
+    padding: 80px 20px;
+    background:
         linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
         url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 60px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 
-  font-family: 'Alice', serif;
-  color: #fffce2;
-  text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+
+    font-family: 'Alice', serif;
+    color: #fffce2;
+    text-align: center;
 }
 
 /* --- En-tête de la section --- */
 .galerie-header {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
 }
 
 .galerie-surtitre {
-  font-size: 18px;
-  letter-spacing: 0.05em;
+    font-size: 18px;
+    letter-spacing: 0.05em;
+}
+
 .histoire-text>p {
     margin: 0 0 20px;
     font-size: 1rem;
@@ -211,49 +213,51 @@ a {
 }
 
 .galerie-separateur {
-  width: 177px;
-  height: 2px;
-  background-color: #cd2828;
+    width: 177px;
+    height: 2px;
+    background-color: #cd2828;
 }
 
 .galerie-titre {
-  font-size: 55px;
-  font-weight: 400;
-  letter-spacing: 0.05em;
+    font-size: 55px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
 }
 
 /* --- Zone Carrousel (Flèches + Image) --- */
 .galerie-carousel {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
 }
 
 .galerie-image {
-  width: 833px;
-  height: 469px;
-  object-fit: contain;
+    width: 833px;
+    height: 469px;
+    object-fit: contain;
 }
 
 .carousel-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.2s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
 }
 
 .carousel-btn:hover {
-  transform: scale(1.1);
+    transform: scale(1.1);
 }
 
 .carousel-btn img {
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
 .histoire-img img {
     display: block;
     width: 100%;
