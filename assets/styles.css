@@ -1,87 +1,161 @@
-/* Reset minimal pour éviter les marges par défaut du navigateur */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-.galerie-section {
+.tarifs-section {
+  position: relative;
   width: 100%;
-  min-height: 960px;
-  padding: 80px 20px;
-  background:
-        linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
-        url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
+  min-height: 584px;
+  background-color: #261914; /* Couleur de secours si le fond brique n'est pas chargé */
+  background-image: url("./e9c13571f925107648447557984668066c66673a.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  
+
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  gap: 60px;
 
   font-family: 'Alice', serif;
   color: #fffce2;
-  text-align: center;
 }
 
-/* --- En-tête de la section --- */
-.galerie-header {
+/* --- Bandeaux décoratifs haut / bas --- */
+.bandeau-deco {
+  width: 100%;
+  height: 33px;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Conteneur principal --- */
+.tarifs-content {
+  width: 100%;
+  max-width: 1100px;
+  padding: 60px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* --- Texte d'introduction --- */
+.tarifs-intro {
+  max-width: 502px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 20px;
+  align-items: flex-start;
+  gap: 19px;
 }
 
-.galerie-surtitre {
-  font-size: 18px;
-  letter-spacing: 0.05em;
-}
-
-.galerie-separateur {
-  width: 177px;
-  height: 2px;
-  background-color: #cd2828;
-}
-
-.galerie-titre {
+.tarifs-titre {
   font-size: 55px;
   font-weight: 400;
   letter-spacing: 0.05em;
 }
 
-/* --- Zone Carrousel (Flèches + Image) --- */
-.galerie-carousel {
+.tarifs-separateur {
+  width: 177px;
+  height: 2px;
+  background-color: #cd2828;
+}
+
+.tarifs-description {
+  max-width: 438px;
+  font-size: 24px;
+  letter-spacing: 0.05em;
+  color: #d9d3a4;
+  line-height: 1.35;
+}
+
+/* --- Quittance (carte papier) --- */
+.quittance-card {
+  position: relative;
+  min-height: 360px;
+  flex-shrink: 0;
+  color: #000;
+}
+
+.quittance-bg {
+  position: absolute;
+  width: 120%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  right: -30px;
+}
+
+.quittance-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  padding: 18px 22px;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: center;
 }
 
-.galerie-image {
-  width: 833px;
-  height: 469px;
-  object-fit: contain;
-}
-
-.carousel-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
+.quittance-header {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  transition: transform 0.2s ease;
+  gap: 6px;
 }
 
-.carousel-btn:hover {
-  transform: scale(1.1);
+.quittance-titre {
+  font-family: 'Alice', serif;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
 }
 
-.carousel-btn img {
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
+.quittance-colonnes {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: 'Alexandria', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: #bd6868;
+}
+
+/* --- Liste des tarifs --- */
+.quittance-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: 'Alegreya SC', serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.quittance-ligne {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quittance-ligne dt {
+  color: #6d6d6d;
+  text-align: left;
+}
+
+.quittance-ligne dd {
+  color: #000;
+  text-align: right;
+  padding-right: 12px;
+}
+
+.quittance-footer {
+  font-family: 'Alice', serif;
+  font-size: 16px;
+  letter-spacing: 0.05em;
+  color: #000;
 }
