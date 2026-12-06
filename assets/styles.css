@@ -15,12 +15,10 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-
   font-family: 'Alice', serif;
   color: #fffce2;
 }
