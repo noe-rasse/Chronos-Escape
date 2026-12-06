@@ -193,7 +193,7 @@ a {
     text-align: center;
 }
 
-/* --- En-tête de la section --- */
+/* En-tête de la section */
 .galerie-header {
     display: flex;
     flex-direction: column;
@@ -224,7 +224,7 @@ a {
     letter-spacing: 0.05em;
 }
 
-/* --- Zone Carrousel (Flèches + Image) --- */
+/* Zone Carrousel (Flèches + Image) */
 .galerie-carousel {
     display: flex;
     align-items: center;
@@ -257,6 +257,8 @@ a {
     height: 70px;
     object-fit: contain;
 }
+
+/* Section histoire */
 
 .section-histoire {
     color: white;
