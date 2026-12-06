@@ -22,345 +22,7 @@ body {
   min-height: 100vh;
 }
 
-/* --- SECTION TARIFS --- */
 
-.tarifs-section {
-  position: relative;
-  width: 100%;
-  min-height: 584px;
-
-  background-color: var(--dark);
-  background:
-    linear-gradient(rgba(0, 0, 0, .8), rgba(0, 0, 0, .8)),
-    url("./e9c13571f925107648447557984668066c66673a.jpg") center / cover no-repeat;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-
-  font-family: 'Alice', serif;
-  color: var(--cream);
-}
-
-/* --- BANDEAUX DÉCORATIFS --- */
-
-.bandeau-deco {
-  display: block;
-  width: 100%;
-  height: 33px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-/* --- CONTENU PRINCIPAL --- */
-
-.tarifs-content {
-  width: 100%;
-  max-width: 1100px;
-  padding: 60px 24px;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 80px;
-}
-
-/* --- INTRODUCTION --- */
-
-.tarifs-intro {
-  max-width: 502px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 19px;
-}
-
-.tarifs-titre {
-  font-size: 3.4375rem;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-  line-height: 1.15;
-}
-
-.tarifs-separateur {
-  width: 177px;
-  height: 2px;
-  background-color: var(--red);
-  flex-shrink: 0;
-}
-
-.tarifs-description {
-  max-width: 438px;
-  font-size: 1.5rem;
-  letter-spacing: 0.05em;
-  color: var(--muted);
-  line-height: 1.35;
-}
-
-/* --- QUITTANCE --- */
-
-.quittance-card {
-  position: relative;
-  width: 420px;
-  min-height: 360px;
-  flex-shrink: 0;
-  color: #000;
-}
-
-.quittance-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  z-index: 0;
-}
-
-.quittance-inner {
-  position: relative;
-  z-index: 1;
-  min-height: 360px;
-  padding: 18px 22px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 16px;
-
-  text-align: center;
-}
-
-.quittance-header {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  width: 100%;
-}
-
-.quittance-titre {
-  font-family: 'Alice', serif;
-  font-size: 2rem;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-}
-
-.quittance-colonnes {
-  width: 100%;
-
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  padding: 0 12px;
-  font-family: 'Alexandria', sans-serif;
-  font-size: 0.875rem;
-  letter-spacing: 0.05em;
-  color: #bd6868;
-}
-
-/* --- LISTE DES TARIFS --- */
-
-.quittance-liste {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-
-  font-family: 'Alegreya SC', serif;
-  font-size: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.05em;
-}
-
-.quittance-ligne {
-  display: flex;
-  justify-content: center;
-  gap: 100px;
-  align-items: center;
-}
-
-.quittance-ligne dt {
-  color: #6d6d6d;
-  text-align: left;
-}
-
-.quittance-ligne dd {
-  color: #000;
-  text-align: right;
-  padding-right: 12px;
-}
-
-.quittance-footer {
-  font-family: 'Alice', serif;
-  font-size: 1rem;
-  letter-spacing: 0.05em;
-  color: #000;
-}
-
-
-/* =========================================
-   TABLETTES
-
-@media screen and (max-width: 900px) {
-
-  .tarifs-content {
-    max-width: 750px;
-    padding: 55px 30px;
-    gap: 35px;
-  }
-
-  .tarifs-titre {
-    font-size: 2.6rem;
-  }
-
-  .tarifs-description {
-    font-size: 1.2rem;
-  }
-
-  .quittance-card {
-    width: 350px;
-    min-height: 330px;
-  }
-
-  .quittance-inner {
-    min-height: 330px;
-    padding: 18px 20px;
-    gap: 12px;
-  }
-
-  .quittance-titre {
-    font-size: 1.8rem;
-  }
-
-  .quittance-liste {
-    font-size: 0.95rem;
-    gap: 12px;
-  }
-
-  .quittance-colonnes {
-    font-size: 0.75rem;
-  }
-
-}
-
-
-/* =========================================
-   PETITES TABLETTES
-
-@media screen and (max-width: 650px) {
-
-  .tarifs-content {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-
-    padding: 45px 24px;
-  }
-
-  .tarifs-intro {
-    width: 100%;
-    max-width: 480px;
-    align-items: center;
-    text-align: center;
-    gap: 15px;
-  }
-
-  .tarifs-titre {
-    font-size: 2.5rem;
-  }
-
-  .tarifs-separateur {
-    width: 120px;
-  }
-
-  .tarifs-description {
-    max-width: 440px;
-    font-size: 1.15rem;
-  }
-
-  .quittance-card {
-    width: min(100%, 390px);
-    min-height: 340px;
-  }
-
-  .quittance-inner {
-    min-height: 340px;
-    padding: 20px 24px;
-  }
-
-  .quittance-titre {
-    font-size: 1.9rem;
-  }
-
-}
-
-
-/* =========================================
-   MOBILES
-
-@media screen and (max-width: 400px) {
-
-  .bandeau-deco {
-    height: 24px;
-  }
-
-  .tarifs-content {
-    padding: 35px 18px;
-    gap: 30px;
-  }
-
-  .tarifs-titre {
-    font-size: 2rem;
-  }
-
-  .tarifs-description {
-    font-size: 1rem;
-  }
-
-  .tarifs-separateur {
-    width: 100px;
-  }
-
-  .quittance-card {
-    min-height: 300px;
-  }
-
-  .quittance-inner {
-    min-height: 300px;
-    padding: 16px 20px;
-    gap: 10px;
-  }
-
-  .quittance-titre {
-    font-size: 1.6rem;
-  }
-
-  .quittance-colonnes {
-    font-size: 0.65rem;
-    gap: 8px;
-  }
-
-  .quittance-liste {
-    font-size: 0.85rem;
-    gap: 10px;
-  }
-
-  .quittance-footer {
-    font-size: 0.85rem;
-  }
-
-  .quittance-ligne dd {
-    padding-right: 5px;
-  }
-
-}
-    color-scheme: dark;
-    --cream: #fffce2;
-    --muted: #d9d3a4;
-    --red: #cd2828;
-    --dark: #151515;
-}
 
 html {
     scroll-behavior: smooth;
@@ -773,6 +435,328 @@ a {
     .histoire-img {
         flex: none;
     }
+}
+
+/* --- SECTION TARIFS --- */
+
+.tarifs-section {
+  position: relative;
+  width: 100%;
+  min-height: 584px;
+
+  background-color: var(--dark);
+  background:
+    linear-gradient(rgba(0, 0, 0, .8), rgba(0, 0, 0, .8)),
+    url("./e9c13571f925107648447557984668066c66673a.jpg") center / cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  font-family: 'Alice', serif;
+  color: var(--cream);
+}
+
+/* --- BANDEAUX DÉCORATIFS --- */
+
+.bandeau-deco {
+  display: block;
+  width: 100%;
+  height: 33px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* --- CONTENU PRINCIPAL --- */
+
+.tarifs-content {
+  width: 100%;
+  max-width: 1100px;
+  padding: 60px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* --- INTRODUCTION --- */
+
+.tarifs-intro {
+  max-width: 502px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 19px;
+}
+
+.tarifs-titre {
+  font-size: 3.4375rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.15;
+}
+
+.tarifs-separateur {
+  width: 177px;
+  height: 2px;
+  background-color: var(--red);
+  flex-shrink: 0;
+}
+
+.tarifs-description {
+  max-width: 438px;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+/* --- QUITTANCE --- */
+
+.quittance-card {
+  position: relative;
+  width: 420px;
+  min-height: 360px;
+  flex-shrink: 0;
+  color: #000;
+}
+
+.quittance-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  z-index: 0;
+}
+
+.quittance-inner {
+  position: relative;
+  z-index: 1;
+  min-height: 360px;
+  padding: 18px 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+
+  text-align: center;
+}
+
+.quittance-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.quittance-titre {
+  font-family: 'Alice', serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.quittance-colonnes {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 0 12px;
+  font-family: 'Alexandria', sans-serif;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  color: #bd6868;
+}
+
+/* --- LISTE DES TARIFS --- */
+
+.quittance-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  font-family: 'Alegreya SC', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.quittance-ligne {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  align-items: center;
+}
+
+.quittance-ligne dt {
+  color: #6d6d6d;
+  text-align: left;
+}
+
+.quittance-ligne dd {
+  color: #000;
+  text-align: right;
+  padding-right: 12px;
+}
+
+.quittance-footer {
+  font-family: 'Alice', serif;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  color: #000;
+}
+
+@media screen and (max-width: 900px) {
+
+  .tarifs-content {
+    max-width: 750px;
+    padding: 55px 30px;
+    gap: 35px;
+  }
+
+  .tarifs-titre {
+    font-size: 2.6rem;
+  }
+
+  .tarifs-description {
+    font-size: 1.2rem;
+  }
+
+  .quittance-card {
+    width: 350px;
+    min-height: 330px;
+  }
+
+  .quittance-inner {
+    min-height: 330px;
+    padding: 18px 20px;
+    gap: 12px;
+  }
+
+  .quittance-titre {
+    font-size: 1.8rem;
+  }
+
+  .quittance-liste {
+    font-size: 0.95rem;
+    gap: 12px;
+  }
+
+  .quittance-colonnes {
+    font-size: 0.75rem;
+  }
+
+}
+
+@media screen and (max-width: 650px) {
+
+  .tarifs-content {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    padding: 45px 24px;
+  }
+
+  .tarifs-intro {
+    width: 100%;
+    max-width: 480px;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .tarifs-titre {
+    font-size: 2.5rem;
+  }
+
+  .tarifs-separateur {
+    width: 120px;
+  }
+
+  .tarifs-description {
+    max-width: 440px;
+    font-size: 1.15rem;
+  }
+
+  .quittance-card {
+    width: min(100%, 390px);
+    min-height: 340px;
+  }
+
+  .quittance-inner {
+    min-height: 340px;
+    padding: 20px 24px;
+  }
+
+  .quittance-titre {
+    font-size: 1.9rem;
+  }
+
+}
+
+@media screen and (max-width: 400px) {
+
+  .bandeau-deco {
+    height: 24px;
+  }
+
+  .tarifs-content {
+    padding: 35px 18px;
+    gap: 30px;
+  }
+
+  .tarifs-titre {
+    font-size: 2rem;
+  }
+
+  .tarifs-description {
+    font-size: 1rem;
+  }
+
+  .tarifs-separateur {
+    width: 100px;
+  }
+
+  .quittance-card {
+    min-height: 300px;
+  }
+
+  .quittance-inner {
+    min-height: 300px;
+    padding: 16px 20px;
+    gap: 10px;
+  }
+
+  .quittance-titre {
+    font-size: 1.6rem;
+  }
+
+  .quittance-colonnes {
+    font-size: 0.65rem;
+    gap: 8px;
+  }
+
+  .quittance-liste {
+    font-size: 0.85rem;
+    gap: 10px;
+  }
+
+  .quittance-footer {
+    font-size: 0.85rem;
+  }
+
+  .quittance-ligne dd {
+    padding-right: 5px;
+  }
+
 }
 
 /* Section avis */
