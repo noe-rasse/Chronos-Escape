@@ -258,6 +258,59 @@ a {
     object-fit: contain;
 }
 
+@media screen and (max-width: 728px) {
+    .galerie-section {
+        min-height: auto;
+        padding: 60px 20px;
+        gap: 40px;
+        align-items: stretch;
+        text-align: left;
+    }
+
+    .galerie-header {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .galerie-titre {
+        font-size: 40px;
+    }
+
+    .galerie-surtitre {
+        font-size: 16px;
+    }
+
+    .galerie-carousel {
+        position: relative;
+        gap: 0;
+    }
+
+    .galerie-image {
+        width: 70vw;
+        height: auto;
+        margin: 0 auto;
+        object-fit: cover;
+    }
+
+    .carousel-btn {
+        position: absolute;
+        margin: auto 0;
+    }
+
+    .carousel-btn:first-child {
+        left: 0;
+    }
+
+    .carousel-btn:last-child {
+        right: 0;
+    }
+
+    .carousel-btn img {
+        width: 62px;
+        height: 62px;
+    }
+}
+
 /* Section histoire */
 
 .section-histoire {
