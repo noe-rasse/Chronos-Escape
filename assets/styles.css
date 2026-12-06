@@ -974,6 +974,7 @@ a {
 
 .review-card p {
     line-height: 1.5;
+    width: 80%;
 }
 
 
@@ -1005,6 +1006,7 @@ a {
 
     .review-card p {
         margin-top: 20px;
+        width: 100%;
     }
 }
 
