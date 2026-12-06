@@ -171,451 +171,441 @@ a {
 
 /* SECTION HISTOIRE */
 
-.galerie-section {
-    width: 100%;
-    min-height: 960px;
-    padding: 80px 20px;
+.section-histoire {
+    color: white;
+    min-height: 820px;
+    padding: 100px max(calc((100% - 1120px) / 2), 8%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background:
         linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)),
         url("./394a9bff7644864e02a58639d73585c906382f18.jpg") center / cover no-repeat;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
+}
 
+.section-histoire .container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.section-histoire .split {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 60px;
+    justify-content: space-between;
+    gap: 80px;
+}
 
-    font-family: 'Alice', serif;
-    color: #fffce2;
+.histoire-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.histoire-text h2 {
+    margin: 0 0 25px;
+    font-family: "Baskervville SC", serif;
+    font-size: 2.8rem;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.histoire-text .red-line {
+    width: 150px;
+    height: 3px;
+    margin-bottom: 30px;
+    background-color: #8b2331;
+}
+
+.histoire-text>p {
+    margin: 0 0 20px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.histoire-text .quote {
+    display: flex;
+    align-items: stretch;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.quote .red-vertical {
+    width: 3px;
+    flex-shrink: 0;
+    background-color: #8b2331;
+}
+
+.quote p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.histoire-img {
+    flex: 0 0 48%;
+    margin: 0;
+}
+
+.histoire-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.4));
+}
+
+/* Section avis */
+
+.reviews {
+    background: linear-gradient(rgba(83, 0, 0, .72), rgba(42, 0, 0, .82)), url("./7e4baadd8a76862e914124bf3573980ad22425ed.png");
+    background-size: cover;
+    padding-top: 40px;
+    padding-right: 20px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+.reviews h2 {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 40px;
+    margin-left: 0;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #FFFCE2;
     text-align: center;
 }
 
-/* --- En-tête de la section --- */
-.galerie-header {
+.review-grid {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 20px;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
-.galerie-surtitre {
-    font-size: 18px;
-    letter-spacing: 0.05em;
+.review-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding-top: 20px;
+    padding-right: 18px;
+    padding-bottom: 24px;
+    padding-left: 18px;
+    background-image: url("./papier-quittance-1972 3.svg");
+    background-position: center;
+    background-size: 150% 150%;
+    background-repeat: no-repeat;
+    color: #000000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
 
-    .histoire-text>p {
-        margin: 0 0 20px;
+.avatar {
+    width: 60px;
+    height: 60px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.review-card h3::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 2px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #CD2828;
+}
+
+.stars {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    color: #CD2828;
+}
+
+.review-card p {
+    line-height: 1.5;
+}
+
+
+@media screen and (min-width: 728px) {
+    .reviews {
+        padding-top: 50px;
+        padding-right: 30px;
+        padding-bottom: 70px;
+        padding-left: 30px;
+    }
+
+    .reviews h2 {
+        font-size: 2.4rem;
+        margin-bottom: 50px;
+    }
+
+    .review-grid {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .review-card {
+        flex: 1;
+        padding-top: 16px;
+        padding-right: 14px;
+        padding-bottom: 20px;
+        padding-left: 14px;
+    }
+
+    .review-card p {
+        margin-top: 20px;
+    }
+}
+
+/* Fin section avis */
+
+/* Footer */
+.site-footer {
+    padding: 40px 40px 20px;
+    background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
+    color: #fff;
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+.footer-main {
+    max-width: 1200px;
+    min-height: 170px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.footer-brand {
+    font-size: 28px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.footer-item img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.footer-item h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.footer-item p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid rgba(255, 255, 255, .4);
+    font-size: 11px;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 12px;
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+    .site-header {
+        padding: 14px 20px;
+        gap: 18px;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .main-nav a {
+        font-size: 10px;
+    }
+
+    .review-grid {
+        gap: 15px;
+    }
+
+    .review-card {
+        padding: 16px 12px;
+        gap: 10px;
+    }
+
+    .avatar {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+
+    .review-card p {
+        font-size: .8rem;
+    }
+
+    .footer-main {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 620px) {
+    .site-header {
+        min-height: 60px;
+        padding: 10px 16px;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .city-button {
+        padding: 9px 13px;
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 720px;
+        min-height: 100svh;
+        padding: 100px 20px 55px;
+    }
+
+    .hero-content {
+        margin-top: 0;
+    }
+
+    .eyebrow {
+        margin-bottom: 15px;
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        margin-bottom: 20px;
+        font-size: 44px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .button {
+        width: min(100%, 280px);
+        min-height: 44px;
+        font-size: 10px;
+    }
+
+    .age-note {
+        font-size: 9px;
+    }
+
+    .reviews {
+        padding: 35px 20px 45px;
+    }
+
+    .reviews h2 {
+        margin-bottom: 25px;
+        font-size: 1.7rem;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        gap: 14px;
+    }
+
+    .review-card {
+        min-height: 145px;
+        padding: 18px 20px;
+        gap: 14px;
+    }
+
+    .avatar {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+    }
+
+    .review-card h3 {
         font-size: 1rem;
-        line-height: 1.6;
     }
 
-    .galerie-separateur {
-        width: 177px;
-        height: 2px;
-        background-color: #cd2828;
+    .stars {
+        font-size: 1.15rem;
     }
 
-    .galerie-titre {
-        font-size: 55px;
-        font-weight: 400;
-        letter-spacing: 0.05em;
+    .review-card p {
+        margin-top: 8px;
+        font-size: .78rem;
     }
 
-    /* --- Zone Carrousel (Flèches + Image) --- */
-    .galerie-carousel {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 40px;
+    .site-footer {
+        padding: 30px 24px 18px;
     }
 
-    .galerie-image {
-        width: 833px;
-        height: 469px;
-        object-fit: contain;
+    .footer-main {
+        min-height: 0;
+        padding-bottom: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
     }
 
-    .carousel-btn {
-        background: none;
-        border: none;
-        cursor: pointer;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: transform 0.2s ease;
+    .footer-brand {
+        align-self: center;
+        margin-bottom: 8px;
     }
 
-    .carousel-btn:hover {
-        transform: scale(1.1);
+    .footer-item {
+        font-size: 11px;
     }
 
-    .carousel-btn img {
-        width: 70px;
-        height: 70px;
-        object-fit: contain;
+    .footer-item h3 {
+        font-size: 13px;
+    }
 
-        .histoire-img img {
-            display: block;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.4));
-        }
-
-        /* Section avis */
-
-        .reviews {
-            background: linear-gradient(rgba(83, 0, 0, .72), rgba(42, 0, 0, .82)), url("./7e4baadd8a76862e914124bf3573980ad22425ed.png");
-            background-size: cover;
-            padding-top: 40px;
-            padding-right: 20px;
-            padding-bottom: 60px;
-            padding-left: 20px;
-            font-family: "Playfair Display", Georgia, serif;
-        }
-
-        .reviews h2 {
-            margin-top: 0;
-            margin-right: 0;
-            margin-bottom: 40px;
-            margin-left: 0;
-            font-size: 2rem;
-            font-weight: 400;
-            color: #FFFCE2;
-            text-align: center;
-        }
-
-        .review-grid {
-            display: flex;
-            flex-direction: column;
-            gap: 40px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .review-card {
-            display: flex;
-            gap: 20px;
-            align-items: flex-start;
-            padding-top: 20px;
-            padding-right: 18px;
-            padding-bottom: 24px;
-            padding-left: 18px;
-            background-image: url("./papier-quittance-1972 3.svg");
-            background-position: center;
-            background-size: 150% 150%;
-            background-repeat: no-repeat;
-            color: #000000;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
-        }
-
-        .avatar {
-            width: 60px;
-            height: 60px;
-            aspect-ratio: 1 / 1;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .review-card h3 {
-            margin: 0;
-            font-size: 1.1rem;
-            font-weight: 400;
-        }
-
-        .review-card h3::after {
-            content: "";
-            display: block;
-            width: 60px;
-            height: 2px;
-            margin-top: 10px;
-            margin-bottom: 10px;
-            background-color: #CD2828;
-        }
-
-        .stars {
-            font-size: 1.4rem;
-            letter-spacing: 2px;
-            color: #CD2828;
-        }
-
-        .review-card p {
-            line-height: 1.5;
-        }
-
-
-        @media screen and (min-width: 728px) {
-            .reviews {
-                padding-top: 50px;
-                padding-right: 30px;
-                padding-bottom: 70px;
-                padding-left: 30px;
-            }
-
-            .reviews h2 {
-                font-size: 2.4rem;
-                margin-bottom: 50px;
-            }
-
-            .review-grid {
-                flex-direction: row;
-                gap: 30px;
-            }
-
-            .review-card {
-                flex: 1;
-                padding-top: 16px;
-                padding-right: 14px;
-                padding-bottom: 20px;
-                padding-left: 14px;
-            }
-
-            .review-card p {
-                margin-top: 20px;
-            }
-        }
-
-        /* Fin section avis */
-
-        /* Footer */
-        .site-footer {
-            padding: 40px 40px 20px;
-            background: radial-gradient(ellipse at top, #4a0000 0%, #000 60%);
-            color: #fff;
-            font-family: "Playfair Display", Georgia, serif;
-        }
-
-        .footer-main {
-            max-width: 1200px;
-            min-height: 170px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 28px;
-        }
-
-        .footer-brand {
-            font-size: 28px;
-        }
-
-        .footer-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 13px;
-        }
-
-        .footer-item img {
-            width: 22px;
-            height: 22px;
-            object-fit: contain;
-        }
-
-        .footer-item h3 {
-            margin: 0 0 8px;
-            font-size: 15px;
-            font-weight: 700;
-        }
-
-        .footer-item p {
-            margin: 0;
-            line-height: 1.5;
-        }
-
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding-top: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 15px;
-            border-top: 1px solid rgba(255, 255, 255, .4);
-            font-size: 11px;
-        }
-
-        .footer-bottom div {
-            display: flex;
-            gap: 12px;
-        }
-
-        /* Responsive */
-        @media screen and (max-width: 900px) {
-            .site-header {
-                padding: 14px 20px;
-                gap: 18px;
-            }
-
-            .main-nav {
-                gap: 15px;
-            }
-
-            .main-nav a {
-                font-size: 10px;
-            }
-
-            .review-grid {
-                gap: 15px;
-            }
-
-            .review-card {
-                padding: 16px 12px;
-                gap: 10px;
-            }
-
-            .avatar {
-                width: 48px;
-                height: 48px;
-                flex-basis: 48px;
-            }
-
-            .review-card p {
-                font-size: .8rem;
-            }
-
-            .footer-main {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 30px;
-            }
-        }
-
-        @media screen and (max-width: 620px) {
-            .site-header {
-                min-height: 60px;
-                padding: 10px 16px;
-                gap: 10px;
-            }
-
-            .brand {
-                font-size: 17px;
-            }
-
-            .main-nav {
-                display: none;
-            }
-
-            .city-button {
-                padding: 9px 13px;
-                font-size: 9px;
-            }
-
-            .hero {
-                min-height: 720px;
-                min-height: 100svh;
-                padding: 100px 20px 55px;
-            }
-
-            .hero-content {
-                margin-top: 0;
-            }
-
-            .eyebrow {
-                margin-bottom: 15px;
-                font-size: 11px;
-            }
-
-            .hero h1 {
-                margin-bottom: 20px;
-                font-size: 44px;
-            }
-
-            .hero-description {
-                font-size: 13px;
-                line-height: 1.5;
-            }
-
-            .desktop-break {
-                display: none;
-            }
-
-            .hero-actions {
-                flex-direction: column;
-                align-items: center;
-                gap: 10px;
-            }
-
-            .button {
-                width: min(100%, 280px);
-                min-height: 44px;
-                font-size: 10px;
-            }
-
-            .age-note {
-                font-size: 9px;
-            }
-
-            .reviews {
-                padding: 35px 20px 45px;
-            }
-
-            .reviews h2 {
-                margin-bottom: 25px;
-                font-size: 1.7rem;
-            }
-
-            .review-grid {
-                grid-template-columns: 1fr;
-                max-width: 420px;
-                gap: 14px;
-            }
-
-            .review-card {
-                min-height: 145px;
-                padding: 18px 20px;
-                gap: 14px;
-            }
-
-            .avatar {
-                width: 58px;
-                height: 58px;
-                flex-basis: 58px;
-            }
-
-            .review-card h3 {
-                font-size: 1rem;
-            }
-
-            .stars {
-                font-size: 1.15rem;
-            }
-
-            .review-card p {
-                margin-top: 8px;
-                font-size: .78rem;
-            }
-
-            .site-footer {
-                padding: 30px 24px 18px;
-            }
-
-            .footer-main {
-                min-height: 0;
-                padding-bottom: 25px;
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 18px;
-            }
-
-            .footer-brand {
-                align-self: center;
-                margin-bottom: 8px;
-            }
-
-            .footer-item {
-                font-size: 11px;
-            }
-
-            .footer-item h3 {
-                font-size: 13px;
-            }
-
-            .footer-bottom {
-                align-items: flex-start;
-                flex-direction: column;
-                font-size: 9px;
-            }
-        }
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        font-size: 9px;
+    }
+}
