@@ -163,10 +163,10 @@ a {
 /* BANDEAU */
 
 .bandeau {
-    height: 100%;
-    width: 100%;
-    position: absolute;
-    top: 520px;
+    background-image: url("./bandeau-papier-peint-1b 2.svg");
+    background-size: cover;
+    background-position: center;
+    height: 3vh;
 }
 
 /* SECTION HISTOIRE */
