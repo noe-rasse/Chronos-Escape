@@ -87,7 +87,7 @@ a {
     place-items: center;
     text-align: center;
     padding: 130px 24px 80px;
-    background: linear-gradient(rgba(0, 0, 0, .53), rgba(0, 0, 0, .60)), url("assets/fbbf7830795616e80f4471d5f69902667135f327.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, .53), rgba(0, 0, 0, .60)), url("./fbbf7830795616e80f4471d5f69902667135f327.jpg") center / cover no-repeat;
 }
 .hero-content {
     width: min(100%, 900px);
@@ -140,7 +140,7 @@ a {
 /* Avis clients */
 .reviews {
     padding: 40px 20px 60px;
-    background: linear-gradient(rgba(83, 0, 0, .72), rgba(42, 0, 0, .82)), url("assets/7e4baadd8a76862e914124bf3573980ad22425ed.png") center / cover no-repeat;
+    background: linear-gradient(rgba(83, 0, 0, .72), rgba(42, 0, 0, .82)), url("./7e4baadd8a76862e914124bf3573980ad22425ed.png") center / cover no-repeat;
     font-family: "Playfair Display", Georgia, serif;
 }
 .reviews h2 {
@@ -165,7 +165,7 @@ a {
     align-items: center;
     gap: 15px;
     color: #211d18;
-    background: url("assets/papier-quittance-1972 3.svg") center / 100% 100% no-repeat;
+    background: url("./papier-quittance-1972 3.svg") center / 100% 100% no-repeat;
 }
 .avatar {
     width: 60px;
